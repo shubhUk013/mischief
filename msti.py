@@ -3,7 +3,7 @@ from tkinter import messagebox
 root = Tk()
 
 root.title("hello buddy")
-root.geometry(1092x1080)
+root.geometry("1092x1080")
 
 label = Label(root , text = "type you want to send  ")
 label.pack(side=LEFT)
